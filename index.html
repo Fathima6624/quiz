@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <style>
+    #border{
+        border: 0.2px solid none;
+        width: 12cm;
+        height: 10cm;
+        background-color: rgba(0, 0, 0, 0.826);
+    }
+    #head{
+        color: white;
+        font-size: x-large;
+        padding: 0.7cm 0.7cm 0.1cm 0.7cm;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    #radio{
+        color: white;
+        font-size: large;
+        
+    }
+    #R{
+        padding-left: 0.7cm;
+        
+    }
+   
+    #button{
+       margin-left: 0.8cm;
+       margin-top: 0.8cm;
+       color: white;
+       background-color: green;
+       width: 2cm;
+       height: 0.9cm;
+       border-radius: 6px;
+    }
+    #button:hover{
+        background-color: blue;
+        cursor: pointer;
+    }
+    #result{padding-left: 0.9cm;
+    padding-top: 0.9cm;
+font-size: large;
+font-weight: bold;
+font-family: Arial, Helvetica, sans-serif;}
+    </style>
+</head>
+<body>
+    <div id="border">
+<h1 id="head">What is the capital of France?</h1>
+<div id="R">
+<input type="radio" id="London"  name="option" value="London">
+<label for="radio" id="radio">London</label>
+</div>
+<br>
+<div id="R">
+<input type="radio" id="Paris" name="option" value="Paris">
+<label for="radio"   id="radio">Paris</label>
+</div>
+<br>
+<div id="R">
+<input type="radio" id="Rome"  name="option" value="Rome">
+<label for="radio"   id="radio">Rome</label>
+</div>
+<br>
+<div id="R">
+<input type="radio" id="Berlin"  name="option" value="Berlin">
+<label for="radio"   id="radio">Berlin</label>
+</div>
+
+<button id="button" onclick="checkAnswer()">Submit</button>
+<div id="result" ></div>
+
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
